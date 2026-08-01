@@ -1,6 +1,6 @@
-const button = document.querySelector('button');
+const button = document.querySelector('btn');
 
-console.log('button');
+console.log('btn');
 let counter = 0;
 
 
